@@ -6,7 +6,7 @@ A fine-tuned `facebook/bart-large` sequence-to-sequence model that generates con
 
 🤗 **Hugging Face Model:** [harish2410/bart-large-dialogsum](https://huggingface.co/harish2410/bart-large-dialogsum)
 
-💻 **GitHub Repository:** [bart-large-dialogsum-summarizer1](https://github.com/harishkarthicklk/bart-large-dialogsum-summarizer1)
+💻 **GitHub Repository:** https://github.com/harishkarthicklk/bart-large-dialogsum-summarizer
 
 ---
 
